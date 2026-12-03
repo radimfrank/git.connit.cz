@@ -9,7 +9,7 @@ Statický vícestránkový web (HTML + CSS) pro GitHub Pages, bez sestavování 
 4. V Settings → Pages ověřte doménu test.connit.cz a zapněte Enforce HTTPS.
 
 ## Před ostrým spuštěním
-Odstraňte `noindex` v `index.html`, upravte `robots.txt` a `CNAME`
+Odstraňte `noindex` ve všech `.html` souborech, upravte `robots.txt` a `CNAME`
 a nechte zkontrolovat text o ochraně osobních údajů.
 
-Fotka a písmo patří do `assets/` (hero.jpg, jost-400/600/700.woff2). Bez nich se použije náhradní vzhled.
+Fotka a písmo jsou v `assets/` (portret.jpg, jost-400/600/700.woff2).
