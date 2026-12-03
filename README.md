@@ -10,6 +10,6 @@ Statický vícestránkový web (HTML + CSS) pro GitHub Pages, bez sestavování 
 
 ## Před ostrým spuštěním
 Odstraňte `noindex` v `index.html`, upravte `robots.txt` a `CNAME`
-a vyřešte stránky o přístupnosti a ochraně údajů (zatím odkazují na starý web).
+a nechte zkontrolovat text o ochraně osobních údajů.
 
 Fotka a písmo patří do `assets/` (hero.jpg, jost-400/600/700.woff2). Bez nich se použije náhradní vzhled.
