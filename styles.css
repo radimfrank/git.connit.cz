@@ -40,3 +40,5 @@ footer{margin-top:80px;background:var(--ink);color:#cfdfd6;font-size:.92rem}foot
 @media(max-width:900px){.hero,.split,.row,.group{grid-template-columns:1fr}.hero{padding:44px 26px}.hero svg{display:none}.grid{grid-template-columns:1fr 1fr}.names{columns:2}}
 @media(max-width:600px){main>section,main>section.wrap{margin-top:52px}.grid,.group>div{grid-template-columns:1fr}.names{columns:1}.cta{padding:30px 24px}.steps li{grid-template-columns:48px 1fr;gap:14px}.steps li::before{width:44px;height:44px;font-size:1.1rem}}
 .legal{max-width:760px}.legal h2{font-size:1.5rem;margin:36px 0 14px}.legal ul{margin:0 0 18px 22px}
+.about{display:grid;grid-template-columns:2fr 3fr;gap:56px;align-items:center}.about img{display:block;width:100%;max-width:440px;height:auto;border-radius:24px}.about blockquote{margin-bottom:28px}
+@media(max-width:900px){.about{grid-template-columns:1fr;gap:32px}.about img{margin:0 auto}}
