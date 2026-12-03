@@ -1,7 +1,7 @@
 @font-face{font-family:"Jost";font-weight:400;font-display:swap;src:url(assets/jost-400.woff2) format("woff2")}
 @font-face{font-family:"Jost";font-weight:600;font-display:swap;src:url(assets/jost-600.woff2) format("woff2")}
 @font-face{font-family:"Jost";font-weight:700;font-display:swap;src:url(assets/jost-700.woff2) format("woff2")}
-:root{--forest:#0F3D32;--lime:#C8F04B;--paper:#F5F7F0;--ink:#14211D;--muted:#52635C;--line:#d5ddd0}
+:root{--forest:#0F3D32;--lime:#DCEBC9;--paper:#F5F7F0;--ink:#14211D;--muted:#52635C;--line:#d5ddd0}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Jost,system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.65}
 a{color:var(--forest)}a:focus-visible{outline:3px solid #4b7f1f;outline-offset:3px}p{margin-bottom:18px}
