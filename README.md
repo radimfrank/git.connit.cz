@@ -12,6 +12,6 @@ Statický vícestránkový web (HTML + CSS) pro GitHub Pages, bez sestavování 
 Odstraňte `noindex` ve všech `.html` souborech, upravte `robots.txt` a `CNAME`
 a nechte zkontrolovat text o ochraně osobních údajů.
 
-Fotka je v `assets/portret.jpg`. Písma Manrope a Fraunces zatím v repozitáři nejsou (použijí se náhradní).
+Fotka je v `assets/portret.jpg`. Písma Manrope a Fraunces (licence OFL) jsou v `assets/`.
 
 Předchozí zelená verze je ve větvi `verze-zelena`.
