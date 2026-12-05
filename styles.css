@@ -145,3 +145,4 @@ dl{margin-top:16px;font-size:14px}dt{color:var(--muted);font-size:12px;font-weig
 @media(max-width:767px){.deco{display:none}.phead{min-height:0}}
 @media(prefers-reduced-motion:reduce){.orbit,.orbit-rev,.breathe,.orb li{animation:none}.cards a{transition:none}}
 @media(max-width:1000px){.deco{right:-190px;opacity:.55}}
+.text a{overflow-wrap:anywhere;text-decoration:underline}
